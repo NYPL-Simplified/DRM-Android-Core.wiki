@@ -6,3 +6,12 @@
 * current development branch 
 * All PR should go towards develop
 * PR from develop to master when Store Versions is ready 
+
+
+```
+<dependency>
+  <groupId>org.nypl.drm</groupId>
+  <artifactId>nypl-drm-core</artifactId>
+  <version>1.0.0</version>
+</dependency>
+```
